@@ -1,0 +1,34 @@
+# Real ILidarAlgo implementation. about.cpp is already in tanway_lidar.
+# Sources live in tanwaylidar_view/algo (sibling of sdk/) unless overridden.
+set(TANWAY_ALGO_SOURCES
+  ${TANWAY_ALGO_SOURCE_DIR}/CloseRangeNoiseFilter.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/CrosstalkFilter.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/DeletePoint.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/DisturbPointFilter.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/DragPoint.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/HighrefFilter.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/LidarAlgo.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/OutlierPoint.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/PointCloudFiltrate.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/RainfogFilter.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/ReflectCalib.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/SmallBlind.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/SunlightNoise.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/DiscretePoint.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/UndistortPoint.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/TwopassPoint.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/MotionPoint.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/CloseRangeNoise128.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/FixedNoise128.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/HighRef128.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/LidarInterfere128.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/HighrefFilter128.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/HighrefFilterFocT.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/UndistortPointMove.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/GroundDet.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/IntDistFilter.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/InterfereNoiseFilter360.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/GrassFilter.cpp
+  ${TANWAY_ALGO_SOURCE_DIR}/ground_base/i_ground.cpp
+  ${CMAKE_CURRENT_LIST_DIR}/../lidar/algo/LidarAlgoCreate.cpp
+)

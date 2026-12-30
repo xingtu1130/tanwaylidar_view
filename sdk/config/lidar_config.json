@@ -1,0 +1,37 @@
+{
+    "lidar_mode": "on-line",
+    "lidar_type": "LT_TW360S_24_serialPort_B",
+    "on-line_config": {
+        "lidar_ip": "192.168.111.51",
+        "host_ip": "192.168.111.204",
+        "data_port": 5600,
+        "dif_port": 5700,
+        "imu_port": 5900,
+        "lidar_id": 0
+    },
+    "off-line_config": {
+        "pcap_file_path": "test.pcap",
+        "lidar_ip": "192.168.111.51",
+        "data_port": 5600,
+        "dif_port": 5700,
+        "imu_port": 5700,
+        "lidar_id": 0,
+        "need_replay": true
+    },
+    "serial_config": {
+        "data_port": "/dev/ttyUSB0",
+        "data_baudrate": 3000000,
+        "control_port": "/dev/ttyUSB1",
+        "control_baudrate": 3000000,
+        "pcf_dual_port": false,
+        "serial_dual_port": false
+    },
+    "ota_config": {
+        "firmware_path": "/path/to/your/firmware.bin",
+        "enabled": false
+    },
+    "algo_config": {
+        "enabled": true,
+        "algo_table_path": "../config/algo_table.json"
+    }
+}
